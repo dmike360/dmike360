@@ -5,7 +5,7 @@
 - <b>SIEMs Deployment (Integrations, Configurations, Log Analysis, Attack Simulation & Active Response....)</b>
   - [WazuLabSetup](https://github.com/dmike360/WazuhLabSetup) 
   - [QRadarLabSetup](https://github.com/dmike360/QRadarLabSetup/blob/main/README.md) 
-  - [Rapid7 InsightIDR SIEM] (in progress....)
+  - [Rapid7 InsightIDR SIEM](https://github.com/dmike360/Rapid7-InsightIDR-SIEM-Lab-Setup/blob/main/README.md)
   - [Microsoft Sentinel] (in progress....)
  
 
