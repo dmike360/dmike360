@@ -7,6 +7,7 @@
   - [QRadarLabSetup](https://github.com/dmike360/QRadarLabSetup/blob/main/README.md) 
   - [Rapid7 InsightIDR SIEM](https://github.com/dmike360/Rapid7-InsightIDR-SIEM-Lab-Setup/blob/main/README.md)
   - [Microsoft Sentinel] (in progress....)
+  - [ElasticLabSetup] (in progress...)
  
 
 - <b>Active Directory (Setup,Configurations, Installation of AD Domain Services, RAS/NAT, DHCP....)</b>
