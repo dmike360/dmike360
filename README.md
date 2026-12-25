@@ -6,7 +6,7 @@
   - [WazuLabSetup](https://github.com/dmike360/WazuhLabSetup) 
   - [QRadarLabSetup](https://github.com/dmike360/QRadarLabSetup/blob/main/README.md) 
   - [Rapid7 InsightIDR SIEM](https://github.com/dmike360/Rapid7-InsightIDR-SIEM-Lab-Setup/blob/main/README.md)
-  - [Microsoft Sentinel] (in progress....)
+  - [Microsoft Sentinel SOC Lab](https://github.com/dmike360/Microsoft-Sentinel-SOC-Lab/blob/main/README.md)
   - [ElasticLabSetup] (in progress...)
  
 
@@ -25,6 +25,8 @@
 <h2> Artificial Intelligence Projects:</h2>
 
   - [Building a IBM Watson Assintant Chatbot](https://github.com/dmike360/IBMChatBotSetup/blob/main/README.md)
+  - [Gray SIEM Onboarding Agent](https://github.com/dmike360/gray-siem-onboard/blob/main/README.md)
+  - [Gray VAPT AI Agent](https://github.com/dmike360/gray-vapt-ai/blob/main/README.md)
 
 
 <h2>Certifications and Licsense:</h2>
