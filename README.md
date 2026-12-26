@@ -32,7 +32,11 @@
 
 <h2>Certifications and Licsense:</h2>
 
-- Blue Team Junior Analyst (BTJA) – Mar 2024 
+
+- Certified LLM Security Professional (CLLMSP) - Jun 2026
+- Certified Cybersecurity Educator Professional (CCEP) - Jan 2026
+- AI Security and Governace - Dec 2025 
+- Blue Team Junior Analyst (BTJA) – Mar 2024
 - CFSS Experience Certificate (Top 25) – Mar 2024 
 - CFSS Certificate of Completion – Feb 2024 
 - Splunk Beginner Course – Feb 2024 
