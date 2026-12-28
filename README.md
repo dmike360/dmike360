@@ -8,7 +8,7 @@
   - [Rapid7 InsightIDR SIEM](https://github.com/dmike360/Rapid7-InsightIDR-SIEM-Lab-Setup/blob/main/README.md)
   - [Microsoft Sentinel SOC Lab](https://github.com/dmike360/Microsoft-Sentinel-SOC-Lab/blob/main/README.md)
   - [ElasticLabSetup] (in progress...)
-  - [SplunkLabSetup](https://github.com/dmike360/kali-splunk-lab) (in progress...)
+  - [SplunkLabSetup](https://github.com/dmike360/kali-splunk-lab)
  
 
 - <b>Active Directory (Setup,Configurations, Installation of AD Domain Services, RAS/NAT, DHCP....)</b>
